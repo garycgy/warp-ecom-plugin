@@ -1,0 +1,17 @@
+{
+  "name": "warp-ecom",
+  "version": "1.0.0",
+  "description": "跨境电商（Amazon）新手卖家全链路运营插件 — 选品分析、广告投放、Listing优化、竞品研究、利润测算。内含4个专业Agent、8个领域Skill、数据铁律和新手生存逻辑。",
+  "author": {
+    "name": "warp-ecom"
+  },
+  "keywords": [
+    "amazon",
+    "cross-border-ecommerce",
+    "product-selection",
+    "ppc-advertising",
+    "listing-optimization",
+    "fba",
+    "sellersprite"
+  ]
+}
